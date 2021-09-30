@@ -4,5 +4,6 @@ You’ll need to use many types of loops for this assignment.  Some may be neste
 You can work on this bottom up or top down.  Bottom up means working on individual low level details first.  For instance, possibly write the code to get input for the remainder of 3.  Remember it has to validate that, so the loop should continue to run while the user gives bad input.  
 
 Top down means you work on the overall flow first without any details filled in.  Possibly create the outer loop to continue playing, then with successive iterations keep applying more detail.
-
+![Image1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_3/Screenshots/Source%20Code%20P1.PNG)
+![Image 2](https://github.com/AustinSoup/CS101L/blob/main/Assignment_3/Screenshots/Source%20Code%20P2.PNG)
 ![](https://github.com/AustinSoup/CS101L/blob/main/Assignment_3/Screenshots/Lab3%20Screenshot.PNG)
