@@ -7,5 +7,6 @@ Top down means you work on the overall flow first without any details filled in.
 ![Image1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_3/Screenshots/Source%20Code%20P1.PNG)
 ![Image 2](https://github.com/AustinSoup/CS101L/blob/main/Assignment_3/Screenshots/Source%20Code%20P2.PNG)
 At the beginning of the code, I started with some print statements. Then I started to write the loop for the program. In the the loop it would start to ask the user for there input, and then I added print statements for the program to output if the user entered number within the criteria or did not. Then when the three numbers came out of the list, the output for the program was coded. Along with asking if the user wanted to play again or not.
+
 ![Image 1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_3/Screenshots/Lab3%20Screenshot.PNG)
 The screenshot shows how the program runs. First it welcomes the player and then asks the user to think of a number between 1 and 100. For the first remainder 3 question it shows that the input must be more than zero but less than 3. Then it shows the input for remainder question5 and 7. Then after the user does all there inputs it outputs the number you were thinking of and tell you how amazing it is. Then at the end it will ask you to play again or if you want to quit the program.
