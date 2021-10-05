@@ -17,6 +17,8 @@ You can edit and run the Slot_UnitTests.py in python just like your program.   H
 
 ![Image 1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_4/Screenshots/Source%20Code%20P1.PNG)
 ![Image 2](https://github.com/AustinSoup/CS101L/blob/main/Assignment_4/Screenshots/Source%20Code%20P2.PNG)
+For the program first I did some edits on the functions. Then I added text to ask for user input for the functions. Then after I tested to make sure the program ran properly. During the process I had to make sure spacing/indentions were correct or the program would not function correctly. I also changed some of the if_main and added extra code. Then I tested the whole thing to make sure it worked.
 
 ![Image 1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_4/Screenshots/Lab4%20Screenshot.PNG)
+The program starts and first asks the user to choose a how many chips they wanted. The value has to be between one and hundred, if the user inputs a value not in that range the program will tell then to enter a value between one and hundred. Then once they enter a value within the range, the program will ask for a wager amount. After you enter the wager amount that is within your bank, the program will spin the slot. The slot will show you what number you got and if you matched any wheels. You can keep wagering as long as you have chips. Then once you lose all your chips it will tell you how much bank you lost in however many spins. Then it'll ask you if you want to play again.
 
