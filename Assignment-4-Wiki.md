@@ -15,3 +15,5 @@ Slot_UnitTests will run your functions and check for valid results.  They don’
 
 You can edit and run the Slot_UnitTests.py in python just like your program.   However, make sure you save your lab05.py program before you run the tests.  It can’t tell that you’ve got some unsaved changes in the editor.
 
+![Image 1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_4/Screenshots/Source%20Code%20P1.PNG)
+![Image 2](https://github.com/AustinSoup/CS101L/blob/main/Assignment_4/Screenshots/Source%20Code%20P2.PNG)
