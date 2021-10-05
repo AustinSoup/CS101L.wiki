@@ -17,3 +17,6 @@ You can edit and run the Slot_UnitTests.py in python just like your program.   H
 
 ![Image 1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_4/Screenshots/Source%20Code%20P1.PNG)
 ![Image 2](https://github.com/AustinSoup/CS101L/blob/main/Assignment_4/Screenshots/Source%20Code%20P2.PNG)
+
+![Image 1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_4/Screenshots/Lab4%20Screenshot.PNG)
+
