@@ -1,4 +1,4 @@
-Creating Functions
+# Creating Functions
  
 Functions make it much easier to debug a program as well.  You can call the function from the command line multiple times to make sure it functions correctly.  Once you are satisfied you can all the function in your program and be confident that the results will be consistent.
 Slots
