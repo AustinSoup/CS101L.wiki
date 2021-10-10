@@ -7,3 +7,9 @@ You will want to use functions to break the program down as much as possible int
 You should be able to iterate over strings by index, get a value in a string by index.  You also need to be able to convert a string value to a number.  All characters in a computer have a number associated with them.  For instance, the string character A has a value of 65, while a lower case a has a value of 97.  You can, get the integer value of a string character with the ord function.  You can convert it back with the chr function as shown below.
 
 Notice in the sample below, we can get the value of A, then we get the value of a, then we get the character associated with the integer 66.  The last part, gets the integer value of the character for the upper case A, we add 1 to it, convert it back to a character with chr and then output the result.  The character that is one higher than A which is B.  
+
+![Image 1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_5/Screenshot/Source%20Code%20P1.PNG)
+![Image 2](https://github.com/AustinSoup/CS101L/blob/main/Assignment_5/Screenshot/Source%20Code%20P2.PNG)
+![Image 3](https://github.com/AustinSoup/CS101L/blob/main/Assignment_5/Screenshot/Source%20Code%20P3.PNG)
+
+![Image 1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_5/Screenshot/Lab5%20Screenshot.PNG)
