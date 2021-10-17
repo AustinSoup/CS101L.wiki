@@ -16,5 +16,6 @@ o	Q. Quit
 
 ![Image 1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_6/Screenshots/Source%20Code%20P1.PNG)
 ![Image 2](https://github.com/AustinSoup/CS101L/blob/main/Assignment_6/Screenshots/Source%20Code%20P2.PNG)
-
+For the program I did edits on the functions. First I started with the print statements for the Print_menu functions, then I coded the rest of the other def functions. After I finished the coded I tested 
 ![Image 1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_6/Screenshots/LAB6%20Screenshot.PNG)
+The screen shot shows the program asking if the user want to Encode, Decode, or Quitting. After the user choses option 1 to encode. It will ask for a brief text for the user to input, then it will ask if how much they want to shift the letters. After the user has input their choices it will show the encrypted text. After it shows you will it will ask again if you want to Encode, Decode, or quit. The screen shot shows the user picks option 2. It again will ask for a brief text for the user to input, then it will ask if how much they want to shift the letters. After the user has input their choices it will show the decrypted text. Then again it will ask again if you want to Encode, Decode, or quit. The screenshot shows the user will input Q and quit the program. Once the program quits the user program a text will show telling the user to "Have an ordinary day".
