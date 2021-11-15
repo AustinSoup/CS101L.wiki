@@ -6,3 +6,9 @@ In this Exam you will ask the user for a text file to read.  You’ll want to re
 ●	Output how many unique words there are. ( Only words more than 3 characters )
 ●	Recover gracefully from the user providing an invalid file.
 ●	You may not finish it all, but work out as much as you can in an orderly manner.  Plan your time efficiently
+
+![Image 1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_10/Screenshots/SC1.PNG)
+![Image 2](https://github.com/AustinSoup/CS101L/blob/main/Assignment_10/Screenshots/SC2.PNG)
+
+![Image 1](https://github.com/AustinSoup/CS101L/blob/main/Assignment_10/Screenshots/O1.PNG)
+![Image 2](https://github.com/AustinSoup/CS101L/blob/main/Assignment_10/Screenshots/O2.PNG)
