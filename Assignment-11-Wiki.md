@@ -16,3 +16,4 @@ Using the clock class we’ve built create a program to ask a user for hours, mi
 ![Image 2](https://github.com/AustinSoup/CS101L/blob/main/Assignment%20_11/Screenshots/SC2.PNG)
 
 ![Image 1](https://github.com/AustinSoup/CS101L/blob/main/Assignment%20_11/Screenshots/O1.PNG)
+The program asks the users to enter the current hour. After the user inputs a number , its the user for the current minute, and also current second. Then the program will show what the user inputted. Then the program will continuously output the time and will keep refreshing to show the time of the clock.
